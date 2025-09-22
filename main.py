@@ -42,6 +42,7 @@ while True:
     img = cv2.flip(img,1)
     cv2.imshow("Image", img)
     if cv2.waitKey(1) & 0xFF == ord('q'):
+        print("Program Ended!!!")
         break
 
 cap.release()
