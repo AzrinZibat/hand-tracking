@@ -15,7 +15,7 @@ pip install opencv-python mediapipe
 ## Usage
 
 ```bash
-python pinch_detector.py
+python main.py
 ```
 
 * Show your hand to the webcam.
